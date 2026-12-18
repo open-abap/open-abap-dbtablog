@@ -121,7 +121,9 @@
     "message_exists": true,
     "line_length": false,
     "names_no_dash": true,
-    "modify_only_own_db_tables": true,
+    "modify_only_own_db_tables": {
+      "ownTables": "^[yz]|^dbtablog$"
+    },
     "start_at_tab": true,
     "check_transformation_exists": true,
     "class_attribute_names": false,
