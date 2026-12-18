@@ -174,7 +174,7 @@ CLASS cl_stab_dblog_utility IMPLEMENTATION.
     lt_fields = lo_source_struct->get_ddic_field_list( ).
     LOOP AT lt_fields INTO ls_field WHERE keyflag = abap_true.
       IF lv_where IS NOT INITIAL.
-        lv_where = lv_where && ' AND '.
+        lv_where = lv_where && ` AND `.
       ENDIF.
       lv_key_length = ls_field-leng.
       lv_key_value = iv_logkey+lv_key_offset(lv_key_length).
